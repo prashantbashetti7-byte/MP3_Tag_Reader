@@ -1,0 +1,25 @@
+
+# Object files
+*.o
+
+# Executable files
+a.out
+mp3tag
+
+# Temporary files
+temp.mp3
+*.tmp
+
+# Debug files
+*.log
+core
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Operating system files
+.DS_Store
+Thumbs.db
